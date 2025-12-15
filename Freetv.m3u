@@ -176,7 +176,7 @@ https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/ch
 #EXTINF:-1 cuid="19" tvg-name="TVI Internacionalᶠᴴᴰ 🇵🇹" tvg-id="tvi.internacional.pt" tvg-logo="https://logo.m3uassets.com/tviinternacional.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal",TVI Internacional 🇵🇹
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tvipt/sh/tviint.m3u8
 #EXTINF:-1 cuid="20" tvg-name="TVI Internacionalᶠᴴᴰ)" tvg-id="TVI.Internacional.pt" tvg-logo="https://logo.m3uassets.com/tviinternacional.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal",TVI Internacional 🇵🇹
-https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNSA0OjU3OjIwIFBNJmhhc2hfdmFsdWU9ODBRU1ZwbGZmZFFtR3FNUXlxcXMxQT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTI3N2E2ZDE5LTk0ODMtNDMzMC1hNDVmLTE5NWJkMzBlMDE5MA==/
+https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNSA4OjQ0OjEgUE0maGFzaF92YWx1ZT01aWx2Qnc2bmxEbkg3TnRUUzJPMHhnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9YTk5ZGZiMTgtMTE4ZS00OWIxLTlkM2EtMmQ3M2M5ODkxODAx/
 
 ============================🔹=============================== 
 🌈 𝙏𝙑𝙡 
@@ -185,7 +185,7 @@ https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlis
 #EXTINF:-1 cuid="21" tvg-name="TVI 🇵🇹" tvg-id="TVI.HD.pt" tvg-logo="https://github.com/inspirationlinks/m3u/raw/live/LogosTv/tvi.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal",TVI 🇵🇹
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tvipt/sh/tvi.m3u8
 #EXTINF:-1 cuid="22" tvg-name="TVI 🇵🇹" tvg-id="TVI.HD.pt" tvg-logo="https://github.com/inspirationlinks/m3u/raw/live/LogosTv/tvi.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal",TVI 🇵🇹
-https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNSA0OjU3OjE5IFBNJmhhc2hfdmFsdWU9Ull3MXJwM3N1SzlaZUw4MUhaUFlWZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPWNjNDZkZDAzLWY4NTctNDRmMS1iNDk0LTQxYTlkNWMxZjFkMg==/
+https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNSA4OjQ0OjAgUE0maGFzaF92YWx1ZT05c0w2YmJvT3duUnRUVGgvRXhFdTJRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MWFjZmFhNjEtYWRmMy00OTIyLWFkYzgtOTZlNGJkODBiOGNk/
 
 ============================🔹=============================== 
 🌈 CNN 𝙏𝙑𝙡 
@@ -194,7 +194,7 @@ https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX
 #EXTINF:-1 cuid="23" tvg-name="CNN Portugal 🇵🇹" tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://raw.githubusercontent.com/inspirationlinks/m3u/live/LogosTv/cnnpt.png" group-logo="https://cdn-icons-png.freepik.com/512/2837/2837605.png" group-title="News 🇵🇹🇧🇷",CNN Portugal 🇵🇹
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tvipt/sh/cnnpt.m3u8
 #EXTINF:-1 cuid="24" tvg-name="CNN Portugal 🇵🇹" tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://github.com/inspirationlinks/m3u/raw/live/LogosTv/cnnpt.png" group-logo="https://cdn-icons-png.freepik.com/512/2837/2837605.png" group-title="News 🇵🇹🇧🇷",CNN Portugal 🇵🇹
-https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNSA0OjU3OjE5IFBNJmhhc2hfdmFsdWU9RmNMcTgvQkdBS2gzdlUwdW1pYzd3dz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTgyZjVlYjI4LTkyZDktNDcyNy05MjAzLWNiMzZiODk3MTA3ZA==/
+https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNSA4OjQ0OjAgUE0maGFzaF92YWx1ZT1DNEhJTi9xRzU0NUlRVDdSYnhVOEl3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9YTQ5YjQ4ZGQtY2M0OS00ZDMyLTk5ODMtNjQyY2ZiNWQxODhl/
 
 ============================🔹=============================== 
 🌈
